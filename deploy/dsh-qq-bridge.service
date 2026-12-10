@@ -1,0 +1,35 @@
+# systemd 单元（可选）：把桥接作为常驻服务。
+# 安装：
+#   sudo cp deploy/dsh-qq-bridge.service /etc/systemd/system/
+#   sudo systemctl daemon-reload && sudo systemctl enable --now dsh-qq-bridge
+# 注意：把下面的 <INSTALL_DIR> 换成本仓库的绝对路径（config.json/.env 相对它解析）。
+[Unit]
+Description=DSH QQ Bridge (OneBot v11 reverse WS -> DSH agent)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=<INSTALL_DIR>
+ExecStart=/usr/bin/node src/main.js
+Environment=NODE_ENV=production
+Restart=on-failure
+RestartSec=5
+# 以专用非 root 用户运行（首次安装前创建：sudo useradd --system --home <INSTALL_DIR> dsh-qq-bridge）
+User=dsh-qq-bridge
+Group=dsh-qq-bridge
+# 状态目录交给 systemd 建（自动 0700，且不要求它预先存在）
+StateDirectory=dsh-qq-bridge
+StateDirectoryMode=0700
+Environment=QQ_BRIDGE_CONFIG=<INSTALL_DIR>/config.json
+# 只监听回环；本进程只需要写自己的 state 目录
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=read-only
+ReadWritePaths=<INSTALL_DIR>
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

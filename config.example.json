@@ -1,0 +1,119 @@
+{
+  "_doc": "dsh-qq-bridge 配置模板：复制为 config.json 后按需修改。未列出的键取 src/config.js 中的默认值。密钥（token）请放在 .env 中，不要写进本文件。",
+  "socialTopics": {
+    "enabled": false
+  },
+  "offlineRecovery": {
+    "enabled": false
+  },
+  "deliveryRecovery": {
+    "enabled": false
+  },
+  "social": {
+    "enabled": false,
+    "stateDir": "",
+    "ownerUserId": "",
+    "analysis": {
+      "enabled": false,
+      "preset": "qq-social",
+      "timeoutMs": 15000,
+      "maxRounds": 20
+    },
+    "initiative": {
+      "enabled": false,
+      "followupDelayMs": 900000,
+      "followupTtlMs": 3600000,
+      "maxPending": 8,
+      "dispatchIntervalMs": 60000,
+      "dispatchCooldownMs": 60000
+    },
+    "styleFeedback": {
+      "enabled": true
+    },
+    "stickerConsent": {
+      "enabled": true
+    },
+    "personaInterests": []
+  },
+  "dsh": {
+    "baseUrl": "http://127.0.0.1:3080",
+    "authToken": "",
+    "provider": "deepseek-official",
+    "model": "deepseek-flash",
+    "reasoningEffort": "max",
+    "agentPreset": "qq-chat",
+    "workspaceTitle": "QQ 聊天",
+    "sessionCwd": "state/agents",
+    "turnTimeoutMs": 120000
+  },
+  "onebot": {
+    "platform": "qq-official",
+    "mode": "reverse-ws",
+    "listenHost": "127.0.0.1",
+    "listenPort": 31400,
+    "httpUrl": "http://127.0.0.1:3000",
+    "accessToken": "",
+    "inboundToken": "",
+    "selfId": "",
+    "actionMode": "http",
+    "actionTimeoutMs": 10000
+  },
+  "allow": {
+    "groups": [],
+    "private": [],
+    "denyGroups": [],
+    "denyPrivate": [],
+    "allowAllWhenEmpty": false,
+    "lurkGroups": [],
+    "commandsWithoutMention": false,
+    "denyUsers": []
+  },
+  "voice": {
+    "mode": "auto",
+    "personaFile": "persona/鲸鱼娘/persona.md",
+    "softLimit": 60,
+    "hardLimit": 150,
+    "sensitivePatterns": []
+  },
+  "wake": {
+    "botNames": [
+      "大肥鱼",
+      "大肥",
+      "肥鱼"
+    ]
+  },
+  "knowledge": {
+    "enabled": false,
+    "file": "",
+    "maxEntries": 3000
+  },
+  "stickers": {
+    "enabled": false,
+    "dir": "stickers",
+    "autoCollect": false,
+    "autoMaxBytes": 1048576
+  },
+  "send": {
+    "gapMs": 800,
+    "maxChars": 500,
+    "replyToTrigger": true,
+    "dedupeWindowMs": 5000,
+    "queueMax": 50,
+    "queueMaxTotal": 500,
+    "imageMaxBytes": 8388608
+  },
+  "agentApi": {
+    "host": "127.0.0.1",
+    "port": 31401
+  },
+  "log": {
+    "level": "info",
+    "auditPath": "state/audit.log"
+  },
+  "console": {
+    "enabled": false,
+    "host": "127.0.0.1",
+    "port": 3100,
+    "token": ""
+  }
+}

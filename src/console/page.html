@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark light">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>大肥鱼 · QQ Bot 控制台</title>
+<style>
+__CONSOLE_STYLE__
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main-content">跳到主内容</a>
+<div class="shell" id="app">
+  <aside class="sidebar" id="sidebar" data-open="false" aria-label="控制台侧栏">
+    <div class="sidebar-brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M4 18c3-7 10-10 16-8 4 1.4 6 4 7 8-1.5 4-5 6-9 6-6 0-11-2-14-6Z" fill="#17b3a3" fill-opacity=".18" stroke="#2dd4bf" stroke-width="1.7"/><path d="M10 16.5c1.6 2.4 3.7 3.6 6.4 3.8 2.6.2 4.9-.8 6.8-3" stroke="#2dd4bf" stroke-width="1.6" stroke-linecap="round"/><circle cx="21.2" cy="15.1" r="1.35" fill="#2dd4bf"/><path d="M26 7.5c1.6 1.1 2.5 2.7 2.7 4.7" stroke="#2dd4bf" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </span>
+      <span class="brand-text">
+        <strong>大肥鱼</strong>
+        <small>BOT CONTROL ROOM</small>
+      </span><span class="brand-version">V2</span>
+    </div>
+    <nav id="sidebar-nav" aria-label="控制台主导航">
+      <div class="nav-group">
+        <p class="nav-group-title" id="nav-group-0">控制台</p>
+        <ul aria-labelledby="nav-group-0">
+          <li><a class="nav-link" href="#/overview" data-view="overview" data-title="运行总览" data-subtitle="连接、运行模式与回合健康一屏掌握">
+            <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V9m5 10V5m5 14v-7m5 7V8"/><path d="M3 21h18"/></svg><span>运行总览</span></a></li>
+          <li><a class="nav-link" href="#/settings" data-view="settings" data-title="设置中心" data-subtitle="模型引擎、回复节奏、人格、记忆、自主行为与接管范围，统一修改">
+            <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 0 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 0 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 0 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 0 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1Z"/></svg><span>设置中心</span><span class="nav-dirty" id="nav-settings-dirty" hidden></span></a></li>
+        </ul>
+      </div>
+      <div class="nav-group">
+        <p class="nav-group-title" id="nav-group-1">对话</p>
+        <ul aria-labelledby="nav-group-1">
+          <li><a class="nav-link" href="#/conversations/sessions" data-view="sessions" data-title="会话与最近对话" data-subtitle="自有会话映射、累计用量与受控重置">
+            <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v11H9l-5 4V6Z"/><path d="M8 10h8M8 13h5"/></svg><span>会话与最近对话</span></a></li>
+          <li><a class="nav-link" href="#/conversations/chat" data-view="chat" data-title="群聊视图" data-subtitle="按会话查看机器人实际收发的最近消息">
+            <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h10a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3H9l-4 3v-3.6A3 3 0 0 1 3 14V8a3 3 0 0 1 3-3Z"/><path d="M8 10h8M8 13h4"/></svg><span>群聊视图</span></a></li>
+          <li><a class="nav-link" href="#/conversations/context" data-view="context" data-title="上下文额度" data-subtitle="每个会话的模型上下文窗口观测（只读、按会话范围）">
+            <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4v8l5 3"/><path d="M4.6 16.5A8 8 0 0 0 12 20"/></svg><span>上下文额度</span></a></li>
+        </ul>
+      </div>
+      <div class="nav-group">
+        <p class="nav-group-title" id="nav-group-2">记忆</p>
+        <ul aria-labelledby="nav-group-2">
+          <li><a class="nav-link" href="#/memory/members" data-view="memory" data-title="成员记忆与关系" data-subtitle="按会话 + 成员的范围化事实、不确定内容与关系证据">
+            <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4h11v14H9z"/><path d="M6 7H4v13h11"/><path d="M12 8h5M12 11.5h5M12 15h3"/></svg><span>成员记忆与关系</span></a></li>
+          <li><a class="nav-link" href="#/memory/social" data-view="social" data-title="社交状态" data-subtitle="记忆、情感与主动行为运行时诊断">
+            <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 20c.6-3.4 2.9-5 5.5-5s4.9 1.6 5.5 5"/><circle cx="17.5" cy="9.5" r="2.2"/><path d="M15.5 19.8c.4-2.6 1.9-3.9 3.6-3.9 1.4 0 2.6.9 3.2 2.5"/></svg><span>社交状态</span></a></li>
+          <li><a class="nav-link" href="#/memory/initiative" data-view="initiative" data-title="主动回访" data-subtitle="有真实来源的待回访提案与平台能力边界">
+            <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 8-8"/><path d="M4 4v4h4"/><path d="M12 8v4l3 2"/></svg><span>主动回访</span></a></li>
+          <li><a class="nav-link" href="#/memory/autonomy" data-view="autonomy" data-title="自主心情" data-subtitle="持续心情、自己的念头与 QQ 账号行动">
+            <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 5.5c-2.4-2.4-5.7-1.3-8.5 1.5-2.8-2.8-6.1-3.9-8.5-1.5C.7 8.3 3 12 12 20c9-8 11.3-11.7 8.5-14.5Z"/></svg><span>自主心情</span></a></li>
+        </ul>
+      </div>
+      <div class="nav-group">
+        <p class="nav-group-title" id="nav-group-3">资源</p>
+        <ul aria-labelledby="nav-group-3">
+          <li><a class="nav-link" href="#/library/stickers" data-view="stickers" data-title="表情库" data-subtitle="缩略图、标签、检索与手动发送（会真实发送到 QQ 会话）">
+            <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><circle cx="9" cy="9.5" r="1.6"/><path d="M4 17l5-4.5 4 3 3-2.5 4 4"/></svg><span>表情库</span></a></li>
+          <li><a class="nav-link" href="#/library/knowledge" data-view="kb" data-title="知识库" data-subtitle="业务词条检索、新增与删除（RAG）">
+            <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h10a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3V4Z"/><path d="M5 17a3 3 0 0 1 3-3h10"/><path d="M9 8h5"/></svg><span>知识库</span></a></li>
+        </ul>
+      </div>
+      <div class="nav-group">
+        <p class="nav-group-title" id="nav-group-4">记录</p>
+        <ul aria-labelledby="nav-group-4">
+          <li><a class="nav-link" href="#/records/turns" data-view="turns" data-title="思考日志" data-subtitle="每轮 prompt / 思维链 / 工具调用 / 最终回复记录">
+            <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4a5 5 0 0 1 5 5c0 1.6-.7 3-1.9 3.9V16h-6.2v-3.1A5 5 0 0 1 12 4Z"/><path d="M9.5 19h5"/></svg><span>思考日志</span></a></li>
+          <li><a class="nav-link" href="#/records/audit" data-view="audit" data-title="审计日志" data-subtitle="事件时间线与可控字段展开">
+            <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5"/><path d="M9 12h7M9 16h7"/></svg><span>审计日志</span></a></li>
+          <li><a class="nav-link" href="#/records/usage" data-view="usage" data-title="令牌与花费" data-subtitle="累计 token 分桶与估算 CNY 费用（与上下文窗口占用无关）">
+            <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v10M9 9.5h4.2a1.8 1.8 0 0 1 0 3.6H9M9 13.1h4.5"/></svg><span>令牌与花费</span></a></li>
+        </ul>
+      </div>
+      <div class="nav-group">
+        <p class="nav-group-title" id="nav-group-5">系统</p>
+        <ul aria-labelledby="nav-group-5">
+          <li><a class="nav-link" href="#/runtime/system" data-view="system" data-title="系统信息" data-subtitle="进程、端口、状态文件、限额与最近异常">
+            <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><path d="M7 9h4M7 12h7M7 15h5"/><path d="M16 8.5h2"/></svg><span>系统信息</span></a></li>
+          <li><a class="nav-link" href="#/runtime/tools" data-view="approvals" data-title="审批与工具" data-subtitle="工具边界、拒绝清单与调用统计（只读）">
+            <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6.5a4 4 0 0 1-5 5L5 16v3h3l4.5-4.5a4 4 0 0 1 5-5"/><path d="M16 3.5l1 2 2 1-2 1-1 2-1-2-2-1 2-1 1-2Z"/></svg><span>审批与工具</span></a></li>
+        </ul>
+      </div>
+    </nav>
+    <div class="sidebar-footer">
+      <p class="sidebar-status"><span class="status-dot" id="sidebar-status-dot" aria-hidden="true"></span><span id="sidebar-status-text">令牌已加载</span></p>
+      <p class="sidebar-meta">v2 · 运维控制台 · <a href="#/runtime/system" data-view="system">系统信息</a></p>
+    </div>
+  </aside>
+  <div class="sidebar-backdrop" id="sidebar-backdrop" hidden></div>
+  <header class="app-header">
+    <button type="button" class="icon-btn" id="nav-toggle" aria-label="打开导航" aria-controls="sidebar" aria-expanded="false">
+      <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+    <span class="header-workspace">DAFEIYU / WORKSPACE</span>
+    <div class="header-title" id="header-title">运行总览</div>
+    <div class="header-right">
+      <span class="header-clock" id="clock" aria-label="当前时间"></span>
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="切换深浅色主题">
+        <svg class="icon-sun" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M2.5 12h2M19.5 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4"/></svg>
+        <svg class="icon-moon" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.5 8.5 0 1 0 10.2 10.2Z"/></svg>
+      </button>
+    </div>
+  </header>
+  <main class="main" id="main-content" tabindex="-1" data-context-poll-ms="20000">
+    <div class="page-head">
+      <nav class="breadcrumb" id="breadcrumb" aria-label="面包屑"></nav>
+      <div class="page-head-row">
+        <div class="page-head-text">
+          <h1 id="view-title">运行总览</h1>
+          <p id="view-subtitle">连接、运行模式与回合健康一屏掌握</p>
+        </div>
+        <div class="page-head-actions" id="view-actions"></div>
+      </div>
+    </div>
+    <div id="view" data-view="overview" data-loaded="0" aria-live="polite"></div>
+    <footer class="main-footer">
+      <span>本地运维控制台 · 所有数据经控制台令牌鉴权</span>
+      <span id="footer-note">上下文额度为只读观测，不触发模型请求、压缩或会话重置。</span>
+    </footer>
+  </main>
+</div>
+<div id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+<dialog id="confirm-dialog" aria-labelledby="confirm-title" aria-describedby="confirm-body">
+  <form method="dialog" class="dialog-form">
+    <h2 id="confirm-title">确认操作</h2>
+    <p id="confirm-body"></p>
+    <div class="dialog-actions">
+      <button type="button" class="btn btn-ghost" id="confirm-cancel" value="cancel">取消</button>
+      <button type="submit" class="btn btn-danger" id="confirm-ok" value="ok">确认</button>
+    </div>
+  </form>
+</dialog>
+<div class="auth-overlay" id="auth-panel" hidden>
+  <div class="auth-card" role="dialog" aria-modal="true" aria-labelledby="auth-title">
+    <h2 id="auth-title">控制台令牌不可用</h2>
+    <p id="auth-message" class="auth-message" role="alert"></p>
+    <form id="auth-form" class="auth-form">
+      <label for="auth-token">当前控制台令牌</label>
+      <input id="auth-token" name="token" type="password" autocomplete="off" spellcheck="false" required placeholder="输入令牌后重试">
+      <p class="hint">令牌只保存在本机浏览器 localStorage（键 qq-console-token），不会显示在页面文本、URL 或日志里。</p>
+      <div class="dialog-actions">
+        <button type="submit" class="btn btn-primary" id="auth-submit">保存并重试</button>
+      </div>
+    </form>
+  </div>
+</div>
+<noscript><div class="noscript">本控制台需要启用 JavaScript 才能显示数据。</div></noscript>
+<script>
+__CONSOLE_SCRIPT__
+</script>
+</body>
+</html>

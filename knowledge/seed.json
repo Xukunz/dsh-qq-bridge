@@ -1,0 +1,1142 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "term": "场均",
+      "definition": "平均每场数据，战舰世界/各类游戏常用；战舰世界多指场均伤害或场均经验。",
+      "aliases": [
+        "场均伤害"
+      ],
+      "tags": [
+        "通用",
+        "数据"
+      ],
+      "category": "通用"
+    },
+    {
+      "term": "胜率",
+      "definition": "获胜场次占比，PVP 游戏常用指标；战舰世界水表里和场次一起看更有意义。",
+      "aliases": [],
+      "tags": [
+        "通用",
+        "数据"
+      ],
+      "category": "通用"
+    },
+    {
+      "term": "命中率",
+      "definition": "命中数/发射数，战舰世界水表指标之一，受炮术和距离影响。",
+      "aliases": [],
+      "tags": [
+        "通用",
+        "数据"
+      ],
+      "category": "通用"
+    },
+    {
+      "term": "rank",
+      "definition": "排位赛；战舰世界「rank」指排位战，按段位匹配。",
+      "aliases": [
+        "排位"
+      ],
+      "tags": [
+        "通用",
+        "玩法"
+      ],
+      "category": "通用"
+    },
+    {
+      "term": "cw",
+      "definition": "军团战（Clan Wars），战舰世界的公会 7v7 排位玩法。",
+      "aliases": [
+        "军团战"
+      ],
+      "tags": [
+        "战舰世界",
+        "玩法"
+      ],
+      "category": "通用"
+    },
+    {
+      "term": "工会",
+      "definition": "玩家公会；战舰世界里常写作「军团」，公会战即 cw。",
+      "aliases": [
+        "军团",
+        "公会"
+      ],
+      "tags": [
+        "通用",
+        "社交"
+      ],
+      "category": "通用"
+    },
+    {
+      "term": "卡池",
+      "definition": "抽卡游戏的限时/常驻角色或武器池；「大保底/小保底」指抽卡保底规则。",
+      "aliases": [
+        "抽卡池"
+      ],
+      "tags": [
+        "通用",
+        "抽卡"
+      ],
+      "category": "通用"
+    },
+    {
+      "term": "保底",
+      "definition": "抽卡保底：连续未出目标时第 N 抽必出；大小保底指两种档位的保底规则。",
+      "aliases": [
+        "小保底",
+        "大保底"
+      ],
+      "tags": [
+        "通用",
+        "抽卡"
+      ],
+      "category": "通用"
+    },
+    {
+      "term": "体力",
+      "definition": "游戏里的养成资源：鸣潮=结晶波片，崩铁=开拓力，用来刷本消耗。",
+      "aliases": [],
+      "tags": [
+        "通用",
+        "养成"
+      ],
+      "category": "通用"
+    },
+    {
+      "term": "周本",
+      "definition": "每周限次的挑战副本（如鸣潮的周本、崩铁的历战余响），给养成材料。",
+      "aliases": [
+        "每周副本"
+      ],
+      "tags": [
+        "通用",
+        "玩法"
+      ],
+      "category": "通用"
+    },
+    {
+      "term": "深渊",
+      "definition": "高难挑战玩法的俗称：鸣潮=逆境深塔，崩铁=混沌回忆/虚构叙事/末日幻影等。",
+      "aliases": [
+        "高难本"
+      ],
+      "tags": [
+        "通用",
+        "玩法"
+      ],
+      "category": "通用"
+    },
+    {
+      "term": "内鬼",
+      "definition": "提前泄露的版本内容（角色/卡池/数值），正式上线前以官方为准。",
+      "aliases": [
+        "爆料",
+        "泄露"
+      ],
+      "tags": [
+        "通用",
+        "社区"
+      ],
+      "category": "通用"
+    },
+    {
+      "term": "前瞻",
+      "definition": "官方版本前瞻直播/公告，通常公布下版本卡池与活动。",
+      "aliases": [
+        "前瞻直播"
+      ],
+      "tags": [
+        "通用",
+        "社区"
+      ],
+      "category": "通用"
+    },
+    {
+      "term": "鸣潮",
+      "definition": "库洛游戏（Kuro Games）开发的开放世界动作 RPG，偏高速战斗与动作弹刀。",
+      "aliases": [
+        "Wuthering Waves",
+        "鸣潮"
+      ],
+      "tags": [
+        "鸣潮",
+        "游戏"
+      ],
+      "category": "鸣潮"
+    },
+    {
+      "term": "库洛游戏",
+      "definition": "鸣潮与战双帕弥什的开发商（Kuro Games）。",
+      "aliases": [
+        "库洛",
+        "Kuro Games"
+      ],
+      "tags": [
+        "鸣潮",
+        "厂商"
+      ],
+      "category": "鸣潮"
+    },
+    {
+      "term": "共鸣者",
+      "definition": "鸣潮里可操作角色的统称（角色卡）。",
+      "aliases": [
+        "角色",
+        "共鸣者"
+      ],
+      "tags": [
+        "鸣潮",
+        "术语"
+      ],
+      "category": "鸣潮"
+    },
+    {
+      "term": "声骸",
+      "definition": "鸣潮的装备/召唤物系统：击杀怪物获得声骸，可装备并召唤释放技能，有主副词条。",
+      "aliases": [
+        "echo",
+        "声骸"
+      ],
+      "tags": [
+        "鸣潮",
+        "系统"
+      ],
+      "category": "鸣潮"
+    },
+    {
+      "term": "共鸣链",
+      "definition": "鸣潮角色的重复抽取提升（类似命座），最高 6 链。",
+      "aliases": [
+        "命座",
+        "共鸣链"
+      ],
+      "tags": [
+        "鸣潮",
+        "养成"
+      ],
+      "category": "鸣潮"
+    },
+    {
+      "term": "音感仪",
+      "definition": "鸣潮武器类型之一（法器类），另有佩枪、臂铠、迅刀、长刃。",
+      "aliases": [
+        "武器类型"
+      ],
+      "tags": [
+        "鸣潮",
+        "系统"
+      ],
+      "category": "鸣潮"
+    },
+    {
+      "term": "深塔",
+      "definition": "逆境深塔，鸣潮的常驻高难挑战（分左右塔+中塔），每月结算星声奖励。",
+      "aliases": [
+        "逆境深塔"
+      ],
+      "tags": [
+        "鸣潮",
+        "玩法"
+      ],
+      "category": "鸣潮"
+    },
+    {
+      "term": "幻痛",
+      "definition": "鸣潮的高难 BOSS 挑战玩法，按分数结算奖励。",
+      "aliases": [
+        "幻痛挑战"
+      ],
+      "tags": [
+        "鸣潮",
+        "玩法"
+      ],
+      "category": "鸣潮"
+    },
+    {
+      "term": "无音区",
+      "definition": "鸣潮的声骸刷取副本区域。",
+      "aliases": [
+        "无音区"
+      ],
+      "tags": [
+        "鸣潮",
+        "玩法"
+      ],
+      "category": "鸣潮"
+    },
+    {
+      "term": "全息战略",
+      "definition": "鸣潮的模拟战斗玩法（类似模拟宇宙），拿奖励与养成材料。",
+      "aliases": [
+        "全息"
+      ],
+      "tags": [
+        "鸣潮",
+        "玩法"
+      ],
+      "category": "鸣潮"
+    },
+    {
+      "term": "残像",
+      "definition": "鸣潮里怪物/敌人的统称（残像），声骸由其掉落。",
+      "aliases": [
+        "怪物"
+      ],
+      "tags": [
+        "鸣潮",
+        "术语"
+      ],
+      "category": "鸣潮"
+    },
+    {
+      "term": "热熔",
+      "definition": "鸣潮属性之一（火），其余为冷凝（冰）、导电（雷）、气动（风）、衍射（光）、湮灭（暗）。",
+      "aliases": [
+        "火属性"
+      ],
+      "tags": [
+        "鸣潮",
+        "属性"
+      ],
+      "category": "鸣潮"
+    },
+    {
+      "term": "今汐",
+      "definition": "鸣潮五星角色（衍射/长刃），岁主共鸣者、人气角色。",
+      "aliases": [
+        "Jinhsi"
+      ],
+      "tags": [
+        "鸣潮",
+        "角色"
+      ],
+      "category": "鸣潮"
+    },
+    {
+      "term": "长离",
+      "definition": "鸣潮五星角色（热熔/迅刀），凤形共鸣者。",
+      "aliases": [
+        "Changli"
+      ],
+      "tags": [
+        "鸣潮",
+        "角色"
+      ],
+      "category": "鸣潮"
+    },
+    {
+      "term": "忌炎",
+      "definition": "鸣潮五星角色（气动/长刃），将军定位。",
+      "aliases": [
+        "Jiyan"
+      ],
+      "tags": [
+        "鸣潮",
+        "角色"
+      ],
+      "category": "鸣潮"
+    },
+    {
+      "term": "爱弥斯",
+      "definition": "鸣潮五星角色（热熔/音感仪/主C），人气角色。",
+      "aliases": [
+        "Aemeath",
+        "爱弥斯"
+      ],
+      "tags": [
+        "鸣潮",
+        "角色"
+      ],
+      "category": "鸣潮"
+    },
+    {
+      "term": "珂莱塔",
+      "definition": "鸣潮五星角色（冷凝/佩枪），冰系主C。",
+      "aliases": [
+        "Carlotta"
+      ],
+      "tags": [
+        "鸣潮",
+        "角色"
+      ],
+      "category": "鸣潮"
+    },
+    {
+      "term": "守岸人",
+      "definition": "鸣潮五星角色（衍射/音感仪），治疗辅助。",
+      "aliases": [
+        "Shorekeeper"
+      ],
+      "tags": [
+        "鸣潮",
+        "角色"
+      ],
+      "category": "鸣潮"
+    },
+    {
+      "term": "卡提希娅",
+      "definition": "鸣潮五星角色（气动/长刃），人气主C。",
+      "aliases": [
+        "Cartethyia"
+      ],
+      "tags": [
+        "鸣潮",
+        "角色"
+      ],
+      "category": "鸣潮"
+    },
+    {
+      "term": "弗洛洛",
+      "definition": "鸣潮五星角色（湮灭/音感仪），湮灭主C。",
+      "aliases": [
+        "Phrolova"
+      ],
+      "tags": [
+        "鸣潮",
+        "角色"
+      ],
+      "category": "鸣潮"
+    },
+    {
+      "term": "维里奈",
+      "definition": "鸣潮四星角色（衍射/音感仪），新手奶妈/辅助。",
+      "aliases": [
+        "Verina"
+      ],
+      "tags": [
+        "鸣潮",
+        "角色"
+      ],
+      "category": "鸣潮"
+    },
+    {
+      "term": "卡卡罗",
+      "definition": "鸣潮五星角色（导电/长刃），雷系主C。",
+      "aliases": [
+        "Calcharo"
+      ],
+      "tags": [
+        "鸣潮",
+        "角色"
+      ],
+      "category": "鸣潮"
+    },
+    {
+      "term": "安可",
+      "definition": "鸣潮五星角色（热熔/音感仪），火系主C。",
+      "aliases": [
+        "Encore"
+      ],
+      "tags": [
+        "鸣潮",
+        "角色"
+      ],
+      "category": "鸣潮"
+    },
+    {
+      "term": "星声",
+      "definition": "鸣潮的抽卡货币（对应原石/星琼类）。",
+      "aliases": [],
+      "tags": [
+        "鸣潮",
+        "养成"
+      ],
+      "category": "鸣潮"
+    },
+    {
+      "term": "结晶波片",
+      "definition": "鸣潮的体力道具（刷本消耗），俗称体力。",
+      "aliases": [],
+      "tags": [
+        "鸣潮",
+        "养成"
+      ],
+      "category": "鸣潮"
+    },
+    {
+      "term": "崩铁",
+      "definition": "《崩坏：星穹铁道》的简称（米哈游 HoYoverse 回合制策略 RPG，英文 Honkai Star Rail/HSR）。",
+      "aliases": [
+        "崩坏：星穹铁道",
+        "星铁",
+        "HSR",
+        "Honkai Star Rail"
+      ],
+      "tags": [
+        "崩铁",
+        "游戏"
+      ],
+      "category": "崩铁",
+      "termino": null
+    },
+    {
+      "term": "命途",
+      "definition": "崩铁角色的职业分类：毁灭、巡猎、智识、同谐、虚无、存护、丰饶、记忆（3.0 起）。",
+      "aliases": [
+        "命途系统"
+      ],
+      "tags": [
+        "崩铁",
+        "系统"
+      ],
+      "category": "崩铁"
+    },
+    {
+      "term": "属性",
+      "definition": "崩铁角色属性：物理、火、冰、雷、风、量子、虚数，共 7 种。",
+      "aliases": [
+        "战斗属性"
+      ],
+      "tags": [
+        "崩铁",
+        "系统"
+      ],
+      "category": "崩铁"
+    },
+    {
+      "term": "光锥",
+      "definition": "崩铁的武器系统，分命途装备，可叠影。",
+      "aliases": [
+        "武器",
+        "光锥"
+      ],
+      "tags": [
+        "崩铁",
+        "系统"
+      ],
+      "category": "崩铁"
+    },
+    {
+      "term": "遗器",
+      "definition": "崩铁的装备系统（4 件套+2 件套+球/绳），有主副词条。",
+      "aliases": [
+        "圣遗物",
+        "遗器"
+      ],
+      "tags": [
+        "崩铁",
+        "系统"
+      ],
+      "category": "崩铁"
+    },
+    {
+      "term": "行迹",
+      "definition": "崩铁角色天赋树（普攻/战技/终结技/天赋/秘技），用材料升级。",
+      "aliases": [
+        "天赋"
+      ],
+      "tags": [
+        "崩铁",
+        "养成"
+      ],
+      "category": "崩铁"
+    },
+    {
+      "term": "星琼",
+      "definition": "崩铁的抽卡货币（原石同类）。",
+      "aliases": [],
+      "tags": [
+        "崩铁",
+        "养成"
+      ],
+      "category": "崩铁"
+    },
+    {
+      "term": "专票",
+      "definition": "崩铁的限定跃迁票（角色活动跃迁用）；常驻票叫通票。",
+      "aliases": [
+        "星轨专票",
+        "专票"
+      ],
+      "tags": [
+        "崩铁",
+        "抽卡"
+      ],
+      "category": "崩铁"
+    },
+    {
+      "term": "模拟宇宙",
+      "definition": "崩铁 Roguelike 玩法，选命途/祝福闯关拿奖励；扩展有差分宇宙。",
+      "aliases": [
+        "模拟宇宙",
+        "差分宇宙"
+      ],
+      "tags": [
+        "崩铁",
+        "玩法"
+      ],
+      "category": "崩铁"
+    },
+    {
+      "term": "忘却之庭",
+      "definition": "崩铁常驻高难挑战，分混沌回忆（记忆/深渊）与虚构叙事等。",
+      "aliases": [
+        "混沌回忆",
+        "虚构叙事"
+      ],
+      "tags": [
+        "崩铁",
+        "玩法"
+      ],
+      "category": "崩铁"
+    },
+    {
+      "term": "末日幻影",
+      "definition": "崩铁的末日幻影高难玩法，按分数结算星琼。",
+      "aliases": [
+        "末日"
+      ],
+      "tags": [
+        "崩铁",
+        "玩法"
+      ],
+      "category": "崩铁"
+    },
+    {
+      "term": "希儿",
+      "definition": "崩铁五星角色（量子/巡猎），早期量子主C。",
+      "aliases": [
+        "Seele"
+      ],
+      "tags": [
+        "崩铁",
+        "角色"
+      ],
+      "category": "崩铁"
+    },
+    {
+      "term": "景元",
+      "definition": "崩铁五星角色（雷/智识），召唤神君输出。",
+      "aliases": [
+        "Jing Yuan"
+      ],
+      "tags": [
+        "崩铁",
+        "角色"
+      ],
+      "category": "崩铁"
+    },
+    {
+      "term": "卡芙卡",
+      "definition": "崩铁五星角色（雷/虚无），DOT 队核心。",
+      "aliases": [
+        "Kafka"
+      ],
+      "tags": [
+        "崩铁",
+        "角色"
+      ],
+      "category": "崩铁"
+    },
+    {
+      "term": "银狼",
+      "definition": "崩铁五星角色（量子/虚无），植入弱点辅助。",
+      "aliases": [
+        "Silver Wolf"
+      ],
+      "tags": [
+        "崩铁",
+        "角色"
+      ],
+      "category": "崩铁"
+    },
+    {
+      "term": "罗刹",
+      "definition": "崩铁五星角色（虚数/丰饶），治疗。",
+      "aliases": [
+        "Luocha"
+      ],
+      "tags": [
+        "崩铁",
+        "角色"
+      ],
+      "category": "崩铁"
+    },
+    {
+      "term": "刃",
+      "definition": "崩铁五星角色（风/毁灭），烧血流主C。",
+      "aliases": [
+        "Blade"
+      ],
+      "tags": [
+        "崩铁",
+        "角色"
+      ],
+      "category": "崩铁"
+    },
+    {
+      "term": "符玄",
+      "definition": "崩铁五星角色（量子/存护），护盾/减伤辅助。",
+      "aliases": [
+        "Fu Xuan"
+      ],
+      "tags": [
+        "崩铁",
+        "角色"
+      ],
+      "category": "崩铁"
+    },
+    {
+      "term": "镜流",
+      "definition": "崩铁五星角色（冰/毁灭），冰系主C。",
+      "aliases": [
+        "Jingliu"
+      ],
+      "tags": [
+        "崩铁",
+        "角色"
+      ],
+      "category": "崩铁"
+    },
+    {
+      "term": "丹恒饮月",
+      "definition": "崩铁五星角色（虚数/毁灭），丹恒的饮月形态。",
+      "aliases": [
+        "饮月君",
+        "DHIL"
+      ],
+      "tags": [
+        "崩铁",
+        "角色"
+      ],
+      "category": "崩铁"
+    },
+    {
+      "term": "黄泉",
+      "definition": "崩铁五星角色（雷/虚无），雷系大C。",
+      "aliases": [
+        "Acheron"
+      ],
+      "tags": [
+        "崩铁",
+        "角色"
+      ],
+      "category": "崩铁"
+    },
+    {
+      "term": "流萤",
+      "definition": "崩铁五星角色（火/毁灭），超击破体系核心。",
+      "aliases": [
+        "Firefly"
+      ],
+      "tags": [
+        "崩铁",
+        "角色"
+      ],
+      "category": "崩铁"
+    },
+    {
+      "term": "花火",
+      "definition": "崩铁五星角色（量子/同谐），增伤辅助。",
+      "aliases": [
+        "Sparkle"
+      ],
+      "tags": [
+        "崩铁",
+        "角色"
+      ],
+      "category": "崩铁"
+    },
+    {
+      "term": "知更鸟",
+      "definition": "崩铁五星角色（物理/同谐），追击队增益辅助。",
+      "aliases": [
+        "Robin"
+      ],
+      "tags": [
+        "崩铁",
+        "角色"
+      ],
+      "category": "崩铁"
+    },
+    {
+      "term": "飞霄",
+      "definition": "崩铁五星角色（风/巡猎），风系主C。",
+      "aliases": [
+        "Feixiao"
+      ],
+      "tags": [
+        "崩铁",
+        "角色"
+      ],
+      "category": "崩铁"
+    },
+    {
+      "term": "开拓力",
+      "definition": "崩铁的体力（刷本/历战余响消耗），俗称体力。",
+      "aliases": [],
+      "tags": [
+        "崩铁",
+        "养成"
+      ],
+      "category": "崩铁"
+    },
+    {
+      "term": "异环",
+      "definition": "完美世界旗下 Hotta Studio（幻塔团队）开发的都市题材开放世界 RPG，主打超自然怪谈与都市生活；英文 Neverness to Everness（简称 NTE）。",
+      "aliases": [
+        "NTE",
+        "Neverness to Everness"
+      ],
+      "tags": [
+        "异环",
+        "游戏"
+      ],
+      "category": "异环"
+    },
+    {
+      "term": "Hotta Studio",
+      "definition": "幻塔与异环的开发商（完美世界旗下）。",
+      "aliases": [
+        "幻塔团队",
+        "Hotta"
+      ],
+      "tags": [
+        "异环",
+        "厂商"
+      ],
+      "category": "异环"
+    },
+    {
+      "term": "幻塔",
+      "definition": "Hotta Studio 开发的开放世界 RPG，异环同属其团队作品。",
+      "aliases": [
+        "Tower of Fantasy"
+      ],
+      "tags": [
+        "异环",
+        "厂商"
+      ],
+      "category": "异环"
+    },
+    {
+      "term": "怪谈",
+      "definition": "异环的核心题材：都市超自然怪谈（异常现象/异象），配合都市探索展开剧情。",
+      "aliases": [
+        "异象"
+      ],
+      "tags": [
+        "异环",
+        "术语"
+      ],
+      "category": "异环"
+    },
+    {
+      "term": "都市开放世界",
+      "definition": "异环的品类定位：在都市里自由探索、开车、做任务，和传统荒野开放世界不同。",
+      "aliases": [],
+      "tags": [
+        "异环",
+        "玩法"
+      ],
+      "category": "异环"
+    },
+    {
+      "term": "战舰世界",
+      "definition": "Wargaming 开发的免费海战 PVP 游戏（World of Warships，WOWS），玩家指挥二战前后军舰对战；玩家俗称「窝窝屎」。",
+      "aliases": [
+        "World of Warships",
+        "WOWS",
+        "窝窝屎",
+        "wws"
+      ],
+      "tags": [
+        "战舰世界",
+        "游戏"
+      ],
+      "category": "战舰世界"
+    },
+    {
+      "term": "Wargaming",
+      "definition": "战舰世界/坦克世界的开发商（WG），玩家常调侃「WG 飞妈」。",
+      "aliases": [
+        "WG"
+      ],
+      "tags": [
+        "战舰世界",
+        "厂商"
+      ],
+      "category": "战舰世界"
+    },
+    {
+      "term": "驱逐舰",
+      "definition": "战舰世界舰种之一（DD），速度快、鱼雷/烟雾，负责占点与侦察。",
+      "aliases": [
+        "DD",
+        "驱逐"
+      ],
+      "tags": [
+        "战舰世界",
+        "舰种"
+      ],
+      "category": "战舰世界"
+    },
+    {
+      "term": "巡洋舰",
+      "definition": "战舰世界舰种之一（CL/CA），兼顾火力与机动，可带雷达/水听。",
+      "aliases": [
+        "CL",
+        "CA",
+        "巡洋"
+      ],
+      "tags": [
+        "战舰世界",
+        "舰种"
+      ],
+      "category": "战舰世界"
+    },
+    {
+      "term": "战列舰",
+      "definition": "战舰世界舰种之一（BB），大口径主炮、厚装甲，核心输出位。",
+      "aliases": [
+        "BB",
+        "战列"
+      ],
+      "tags": [
+        "战舰世界",
+        "舰种"
+      ],
+      "category": "战舰世界"
+    },
+    {
+      "term": "航空母舰",
+      "definition": "战舰世界舰种之一（CV），用飞机攻击/侦察，老版本为 RTS 操作。",
+      "aliases": [
+        "CV",
+        "航母"
+      ],
+      "tags": [
+        "战舰世界",
+        "舰种"
+      ],
+      "category": "战舰世界"
+    },
+    {
+      "term": "潜艇",
+      "definition": "战舰世界舰种之一（SS），可潜航偷袭，反潜机制复杂。",
+      "aliases": [
+        "SS",
+        "潜艇"
+      ],
+      "tags": [
+        "战舰世界",
+        "舰种"
+      ],
+      "category": "战舰世界"
+    },
+    {
+      "term": "装甲区",
+      "definition": "战舰世界的核心区（Citadel），被打穿会造成大量伤害，俗称「核心」。",
+      "aliases": [
+        "核心区",
+        "Citadel"
+      ],
+      "tags": [
+        "战舰世界",
+        "机制"
+      ],
+      "category": "战舰世界"
+    },
+    {
+      "term": "过穿",
+      "definition": "炮弹穿透但未在舰体内爆炸，只造成较低伤害（术语 overpen）。",
+      "aliases": [
+        "overpen"
+      ],
+      "tags": [
+        "战舰世界",
+        "机制"
+      ],
+      "category": "战舰世界"
+    },
+    {
+      "term": "跳弹",
+      "definition": "炮弹入射角过大弹开（术语 ricochet），不造成伤害。",
+      "aliases": [
+        "ricochet"
+      ],
+      "tags": [
+        "战舰世界",
+        "机制"
+      ],
+      "category": "战舰世界"
+    },
+    {
+      "term": "鱼雷",
+      "definition": "战舰世界主要反舰手段之一，有伤害/进水/射程/速度等属性。",
+      "aliases": [
+        "鱼雷管"
+      ],
+      "tags": [
+        "战舰世界",
+        "机制"
+      ],
+      "category": "战舰世界"
+    },
+    {
+      "term": "防空",
+      "definition": "战舰世界的防空炮与防空圈机制，用来打飞机；有中近程圈与秒伤。",
+      "aliases": [
+        "AA"
+      ],
+      "tags": [
+        "战舰世界",
+        "机制"
+      ],
+      "category": "战舰世界"
+    },
+    {
+      "term": "隐蔽",
+      "definition": "战舰世界的隐蔽值，决定被发现距离；隐蔽好可以偷袭/开火隐身。",
+      "aliases": [
+        "隐蔽值"
+      ],
+      "tags": [
+        "战舰世界",
+        "机制"
+      ],
+      "category": "战舰世界"
+    },
+    {
+      "term": "舰长技能",
+      "definition": "战舰世界的舰长加点系统（技能点），影响生存/输出/隐蔽等。",
+      "aliases": [
+        "加血",
+        "技能点"
+      ],
+      "tags": [
+        "战舰世界",
+        "养成"
+      ],
+      "category": "战舰世界"
+    },
+    {
+      "term": "信号旗",
+      "definition": "战舰世界的消耗品加成（信号旗），给经验/银币/属性加成。",
+      "aliases": [
+        "旗子"
+      ],
+      "tags": [
+        "战舰世界",
+        "养成"
+      ],
+      "category": "战舰世界"
+    },
+    {
+      "term": "研发局",
+      "definition": "战舰世界的资源/兑换系统（研究点），可换特殊舰船与图纸。",
+      "aliases": [
+        "研究点"
+      ],
+      "tags": [
+        "战舰世界",
+        "系统"
+      ],
+      "category": "战舰世界"
+    },
+    {
+      "term": "钢铁",
+      "definition": "战舰世界的高级资源之一（钢铁），兑换 X 级特种船常用。",
+      "aliases": [
+        "钢"
+      ],
+      "tags": [
+        "战舰世界",
+        "资源"
+      ],
+      "category": "战舰世界"
+    },
+    {
+      "term": "煤炭",
+      "definition": "战舰世界的高级资源之一（煤），可换特种船/舰长等。",
+      "aliases": [
+        "煤"
+      ],
+      "tags": [
+        "战舰世界",
+        "资源"
+      ],
+      "category": "战舰世界"
+    },
+    {
+      "term": "闪击战",
+      "definition": "《战舰世界闪击战》手游版（WOWS Blitz），和端游数据不互通。",
+      "aliases": [
+        "Blitz",
+        "闪击战"
+      ],
+      "tags": [
+        "战舰世界",
+        "手游"
+      ],
+      "category": "战舰世界"
+    },
+    {
+      "term": "国服",
+      "definition": "战舰世界国服由 360 代理；另有莱服（俄服）、Steam/欧服等，账号数据不互通。",
+      "aliases": [
+        "360服",
+        "莱服",
+        "俄服"
+      ],
+      "tags": [
+        "战舰世界",
+        "服务器"
+      ],
+      "category": "战舰世界"
+    },
+    {
+      "term": "大和",
+      "definition": "战舰世界日系 X 级战列舰（Yamato），460mm 主炮，人气船。",
+      "aliases": [
+        "Yamato"
+      ],
+      "tags": [
+        "战舰世界",
+        "舰船"
+      ],
+      "category": "战舰世界"
+    },
+    {
+      "term": "蒙大拿",
+      "definition": "战舰世界美系 X 级战列舰（Montana），12 门 406mm。",
+      "aliases": [
+        "Montana"
+      ],
+      "tags": [
+        "战舰世界",
+        "舰船"
+      ],
+      "category": "战舰世界"
+    },
+    {
+      "term": "得梅因",
+      "definition": "战舰世界美系 X 级巡洋舰（Des Moines），高射速重巡。",
+      "aliases": [
+        "Des Moines",
+        "DM"
+      ],
+      "tags": [
+        "战舰世界",
+        "舰船"
+      ],
+      "category": "战舰世界"
+    },
+    {
+      "term": "岛风",
+      "definition": "战舰世界日系 X 级驱逐舰（Shimakaze），15 雷高速鱼雷。",
+      "aliases": [
+        "Shimakaze",
+        "岛风"
+      ],
+      "tags": [
+        "战舰世界",
+        "舰船"
+      ],
+      "category": "战舰世界"
+    }
+  ]
+}

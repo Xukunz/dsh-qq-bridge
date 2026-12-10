@@ -1,0 +1,47 @@
+use_default_settings: true
+
+general:
+  instance_name: "qq-bot-searxng"
+  enable_metrics: false
+
+search:
+  safe_search: 0
+  autocomplete: ""
+  default_lang: "zh-CN"
+  formats:
+    - html
+    - json
+
+server:
+  secret_key: "CHANGE_ME_run_openssl_rand_hex_32"
+  limiter: false
+  image_proxy: false
+
+# 仅启用高稳定性中文高信噪比引擎：bing (zh-CN) / bilibili / moegirl
+# 显式禁用极易触发验证码失效的 baidu 与 sogou
+engines:
+  - name: bing
+    engine: bing
+    shortcut: bi
+    weight: 1.4
+    disabled: false
+  - name: bilibili
+    engine: bilibili
+    shortcut: bili
+    categories: [general, videos]
+    weight: 1.5
+    disabled: false
+  - name: moegirl
+    engine: mediawiki
+    base_url: https://mzh.moegirl.org.cn/
+    shortcut: moe
+    weight: 1.5
+    disabled: false
+  - name: baidu
+    disabled: true
+  - name: sogou
+    disabled: true
+  - name: google
+    disabled: true
+  - name: duckduckgo
+    disabled: true

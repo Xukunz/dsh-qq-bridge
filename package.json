@@ -1,0 +1,20 @@
+{
+  "name": "dsh-qq-bridge",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "把 QQ（OneBot v11 / NapCat）接到 DeepSeek Harness agent 的聊天机器人桥接，附带 Web 运维控制台（零第三方依赖）",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "scripts": {
+    "test": "bash tests/run_all.sh",
+    "test:selftest": "bash tests/run_all.sh --self-test",
+    "check:tools": "node scripts/scan-dsh-tool-names.mjs --check",
+    "config:check": "node src/config.js --check --config config.example.json",
+    "start": "node src/main.js",
+    "selftest": "node src/main.js --selftest"
+  },
+  "license": "MIT"
+}

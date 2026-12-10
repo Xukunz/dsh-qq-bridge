@@ -1,0 +1,10 @@
+{
+  "_doc": "命令目录静态种子。公开发行版不附带任何后台查询命令，items 为空时查询路由永远不会命中，机器人只做聊天。",
+  "version": "seed-empty",
+  "domains": ["general", "unknown"],
+  "roles": [],
+  "items": [],
+  "domainAliases": {},
+  "unsupportedGames": [],
+  "rolesByDomain": {}
+}

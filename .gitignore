@@ -1,0 +1,31 @@
+# 密钥与本机配置
+.env
+.env.*
+!.env.example
+/config.json
+/config.*.json
+!/config.example.json
+
+# 运行时数据（聊天记录、记忆、审计日志、会话）
+state/
+.runtime/
+.investigations/
+.test-tmp/
+tests/tmp/
+*.log
+*.pid
+
+# 用户自备素材
+stickers/*
+!stickers/README.md
+!stickers/manifest.json
+integrations/codex-chat/character-references/*
+!integrations/codex-chat/character-references/index.json
+persona/**/*.bak*
+
+# 依赖与缓存
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+tests/eval/fixtures/

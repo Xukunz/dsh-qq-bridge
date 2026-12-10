@@ -1,0 +1,20 @@
+import fs from 'node:fs';import os from 'node:os';import path from 'node:path';
+import {createBridge} from '../../src/index.js';
+const ROOT=path.resolve(import.meta.dirname,'../..');let seq=0;
+export async function mutationBridge({dir=fs.mkdtempSync(path.join(os.tmpdir(),'tool-mutation-bridge-')),enabled=true,behavior,runtimeState,fullStart=false}={}){
+ const state=path.join(dir,'state'),stickers=path.join(dir,'stickers');let turn=async()=>({text:'<SILENCE>'});const sent=[],errors=[];
+ const config={deliveryRecovery:{enabled},dsh:{sessionCwd:state,baseUrl:'http://127.0.0.1:1'},knowledge:{enabled:true,file:path.join(state,'knowledge.json')},stickers:{enabled:true,autoCollect:false,dir:stickers},voice:{personaFile:path.join(ROOT,'persona/鲸鱼娘/persona.md')},onebot:{selfId:'10001',accessToken:'fixture-qq-token',inboundToken:'fixture-inbound-token',httpUrl:'http://127.0.0.1:1'},backend:{wsToken:'fixture-backend-token',baseUrl:'http://127.0.0.1:1'},allow:{groups:['20001'],commandsWithoutMention:true},send:{gapMs:1},log:{level:'error',auditPath:path.join(dir,'audit.log')}};
+ if(behavior){fs.mkdirSync(state,{recursive:true});fs.writeFileSync(path.join(state,'behavior.json'),JSON.stringify(behavior));}
+ if(runtimeState){fs.mkdirSync(state,{recursive:true});fs.writeFileSync(path.join(state,'runtime.json'),JSON.stringify(runtimeState));}
+ const file=path.join(dir,'config.json');fs.writeFileSync(file,JSON.stringify(config));
+ const counts={main:0,judge:0,ensure:0};
+ const bridge=await createBridge({configPath:file,env:{},deps:{turnRunner:async input=>{counts.main++;try{return await turn(input);}catch(error){errors.push(error);throw error;}},intentJudge:async()=>{counts.judge++;return JSON.stringify({kind:'query'});}}});
+ bridge.social.grantReuseConsent({key:'group:20001',userId:'30001',by:'member',source:{messageId:'fixture-consent-30001',text:'这张梗图可以收藏随便用',time:1}});bridge.social.grantReuseConsent({key:'group:20001',userId:'30002',by:'member',source:{messageId:'fixture-consent-30002',text:'这张梗图可以收藏随便用',time:1}}); bridge.sessions.ensure=async()=> {counts.ensure++;return 'synthetic-session';};bridge.sessions.retire=async()=>({retired:true,cleaned:true});bridge.onebotApi.sendGroupMsg=async(groupId,message)=>{sent.push(message);return {message_id:`ack-${++seq}`};};
+ let consoleUrl=null;
+ if(fullStart){
+  // All listeners use ephemeral loopback ports; the external stream seam is fake.
+  bridge.config.onebot.listenPort=0;bridge.config.onebot.listenHost='127.0.0.1';bridge.config.agentApi.port=0;bridge.config.console={...bridge.config.console,enabled:true,host:'127.0.0.1',port:0,token:'fixture-console-only'};
+  bridge.stream.connect=async()=>{};const info=bridge.log.info;bridge.log.info=(event,data)=>{if(event==='bridge.console')consoleUrl=data.url;return info(event,data);};await bridge.start();
+ }else await new Promise(r=>bridge.agentApiServer.listen(0,'127.0.0.1',r));
+ return {dir,state,stickers,bridge,sent,counts,consoleCall:async body=>{const r=await fetch(consoleUrl+'api/runtime',{method:'POST',headers:{'content-type':'application/json','x-console-token':'fixture-console-only'},body:JSON.stringify(body)});return {status:r.status,body:await r.json()};},setTurn:f=>turn=f,run:(text='ww今汐面板',extra={})=>bridge.onEvent({kind:'group',key:'group:20001',groupId:'20001',userId:'30001',messageId:`source-${++seq}`,text,mentionedSelf:true,mentionedOthers:false,atList:[],imageFiles:[],...extra}),call:async(input,route,body={})=>{const token=input.prompt.match(/token=(\S+)/u)[1];const r=await fetch(`http://127.0.0.1:${bridge.agentApiServer.address().port}${route}`,{method:'POST',headers:{'content-type':'application/json','x-agent-call':'1','x-agent-token':token},body:JSON.stringify({key:input.key,...body})});return {status:r.status,body:await r.json()};},async close(remove=true){bridge.agentApiServer.closeAllConnections();await bridge.stop();await bridge.log.close();if(remove)fs.rmSync(dir,{recursive:true,force:true});if(errors.length)throw errors[0];}};
+}
